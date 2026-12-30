@@ -2,8 +2,8 @@
 
 An IPL data project in two parts, both live:
 
-- **Chase tracker** ([chase.f4w4z.dev](https://chase.f4w4z.dev)): an XGBoost model that gives the chasing team's win probability after every ball of an IPL second innings, with a replay of any match.
-- **Cricket Arcade** ([chase.f4w4z.dev/arcade/](https://chase.f4w4z.dev/arcade/)): four trivia mini-games built from the same data, with an LLM pipeline where every fact is verified by SQL before a player sees it.
+- **Chase tracker** ([chase.f4w4z.dev](https://chase-tracker-static.vercel.app)): an XGBoost model that gives the chasing team's win probability after every ball of an IPL second innings, with a replay of any match.
+- **Cricket Arcade** ([chase.f4w4z.dev/arcade/](https://chase-tracker-static.vercel.app/arcade/)): four trivia mini-games built from the same data, with an LLM pipeline where every fact is verified by SQL before a player sees it.
 
 Both run as static sites. There is no server to keep awake and no API key in production.
 
